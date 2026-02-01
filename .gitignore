@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+
+# Editor / Vim
+*.swp
+*.swo
+*.swn
+*.bak
+*~
+.vim/
+.vimrc.local
+
+# Temporary files
+tmp/
+temp/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
